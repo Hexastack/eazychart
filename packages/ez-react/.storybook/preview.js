@@ -1,5 +1,5 @@
 import 'eazychart-css/css/style.css';
-import './docs-root.css';
+import '../../ez-dev/storybook/docs-root.css';
 
 export const parameters = {
   // https://storybook.js.org/docs/react/essentials/actions#automatically-matching-args
